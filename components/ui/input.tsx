@@ -4,6 +4,11 @@ export default function Input({ inputType, ...props }) {
   if (inputType === "text") {
     return <TextInput style={styles.textInp} {...props} />;
   }
+  if (inputType === "password") {
+    return (
+      <TextInput secureTextEntry={true} style={styles.textInp} {...props} />
+    );
+  }
 }
 
 const styles = StyleSheet.create({
