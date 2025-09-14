@@ -7,7 +7,7 @@ export default function Login() {
     <View style={styles.container}>
       <View style={styles.inputContainer}>
         <Input inputType="text" placeholder="Email" />
-        <Input inputType="text" placeholder="Password" />
+        <Input inputType="password" placeholder="Password" />
       </View>
       <Button>
         <Text style={styles.text}>Login</Text>
