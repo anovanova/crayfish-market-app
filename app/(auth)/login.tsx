@@ -1,19 +1,24 @@
 import Button from "@/components/ui/button";
-import { Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
 export default function Login() {
   return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
+    <View style={styles.container}>
       <Button>
-        <Text>Login</Text>
+        <Text style={styles.text}>Login</Text>
       </Button>
-      <Text>Login screen.</Text>
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: "center",
+    padding: 12,
+  },
+  text: {
+    fontWeight: 600,
+    fontSize: 18,
+  },
+});
