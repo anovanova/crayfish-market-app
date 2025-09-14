@@ -1,3 +1,4 @@
+import Button from "@/components/ui/button";
 import { Text, View } from "react-native";
 
 export default function Login() {
@@ -9,6 +10,9 @@ export default function Login() {
         alignItems: "center",
       }}
     >
+      <Button>
+        <Text>Login</Text>
+      </Button>
       <Text>Login screen.</Text>
     </View>
   );
