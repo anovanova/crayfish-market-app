@@ -5,8 +5,10 @@ import { StyleSheet, Text, View } from "react-native";
 export default function Login() {
   return (
     <View style={styles.container}>
-      <Input inputType="text" placeholder="Email" />
-      <Input inputType="text" placeholder="Password" />
+      <View style={styles.inputContainer}>
+        <Input inputType="text" placeholder="Email" />
+        <Input inputType="text" placeholder="Password" />
+      </View>
       <Button>
         <Text style={styles.text}>Login</Text>
       </Button>
@@ -17,8 +19,12 @@ export default function Login() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: "center",
     padding: 12,
+  },
+  inputContainer: {
+    justifyContent: "center",
+    flex: 1,
+    gap: 10,
   },
   text: {
     fontWeight: 600,
