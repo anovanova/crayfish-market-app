@@ -27,7 +27,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   text: {
-    fontWeight: 600,
-    fontSize: 18,
+    fontWeight: 500,
+    fontSize: 16,
   },
 });
