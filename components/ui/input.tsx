@@ -8,7 +8,7 @@ export default function Input({ inputType, ...props }) {
 
 const styles = StyleSheet.create({
   textInp: {
-    backgroundColor: "#F2F2F2",
+    backgroundColor: "#E6E6E6",
     padding: 18,
     borderRadius: 6,
   },
