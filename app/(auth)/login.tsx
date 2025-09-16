@@ -14,12 +14,16 @@ export default function Login() {
           <Text style={styles.text}>Login</Text>
         </Button>
         <View style={styles.textContainer}>
-          <Text style={{ color: "#5E5E5E" }}>
+          <Text
+            style={{
+              color: "#5E5E5E",
+            }}
+          >
             Don&apos;t have an account?{" "}
-            <Pressable>
-              <Text style={styles.registerText}>Register</Text>
-            </Pressable>
           </Text>
+          <Pressable>
+            <Text style={styles.registerText}>Register</Text>
+          </Pressable>
         </View>
       </View>
     </View>
@@ -42,7 +46,9 @@ const styles = StyleSheet.create({
   },
   textContainer: {
     alignItems: "center",
+    justifyContent: "center",
     flex: 1,
+    flexDirection: "row",
   },
   registerText: {
     color: "#4E84C7",
