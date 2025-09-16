@@ -1,18 +1,22 @@
 import Button from "@/components/ui/button";
 import Input from "@/components/ui/input";
+import { useRouter } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function Login() {
+  const router = useRouter();
   return (
     <View style={styles.container}>
       <View style={styles.inputContainer}>
         <Input inputType="text" placeholder="Email" />
         <Input inputType="password" placeholder="Password" />
       </View>
+
       <View style={styles.loginRegisterContainer}>
         <Button>
           <Text style={styles.text}>Login</Text>
         </Button>
+
         <View style={styles.textContainer}>
           <Text
             style={{
@@ -21,7 +25,7 @@ export default function Login() {
           >
             Don&apos;t have an account?{" "}
           </Text>
-          <Pressable>
+          <Pressable onPress={() => router.navigate("/register")}>
             <Text style={styles.registerText}>Register</Text>
           </Pressable>
         </View>
