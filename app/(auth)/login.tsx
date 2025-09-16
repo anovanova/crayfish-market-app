@@ -9,9 +9,17 @@ export default function Login() {
         <Input inputType="text" placeholder="Email" />
         <Input inputType="password" placeholder="Password" />
       </View>
-      <Button>
-        <Text style={styles.text}>Login</Text>
-      </Button>
+      <View style={styles.loginRegisterContainer}>
+        <Button>
+          <Text style={styles.text}>Login</Text>
+        </Button>
+        <View style={styles.textContainer}>
+          <Text style={{ color: "#5E5E5E" }}>
+            Don&apos;t have an account?{" "}
+            <Text style={styles.registerText}>Register</Text>
+          </Text>
+        </View>
+      </View>
     </View>
   );
 }
@@ -20,11 +28,23 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     padding: 12,
+    paddingBottom: 30,
   },
   inputContainer: {
     justifyContent: "center",
     flex: 1,
     gap: 10,
+  },
+  loginRegisterContainer: {
+    gap: 10,
+  },
+  textContainer: {
+    alignItems: "center",
+    flex: 1,
+  },
+  registerText: {
+    color: "#4E84C7",
+    fontWeight: 700,
   },
   text: {
     fontWeight: 500,
