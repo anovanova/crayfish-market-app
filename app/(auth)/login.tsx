@@ -1,6 +1,6 @@
 import Button from "@/components/ui/button";
 import Input from "@/components/ui/input";
-import { StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function Login() {
   return (
@@ -16,7 +16,9 @@ export default function Login() {
         <View style={styles.textContainer}>
           <Text style={{ color: "#5E5E5E" }}>
             Don&apos;t have an account?{" "}
-            <Text style={styles.registerText}>Register</Text>
+            <Pressable>
+              <Text style={styles.registerText}>Register</Text>
+            </Pressable>
           </Text>
         </View>
       </View>
